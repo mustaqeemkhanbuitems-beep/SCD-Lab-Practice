@@ -1,0 +1,6 @@
+My First GitHub Project
+
+Name: Mustaqeem Khan
+Subject: Software Construction and Development
+
+This is my first text file created for Lab 2.
